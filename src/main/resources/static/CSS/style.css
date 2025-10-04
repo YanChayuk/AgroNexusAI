@@ -1,0 +1,147 @@
+/** style.css — стили для сайта AgroNexus AI */
+
+/* Базовые настройки */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+a {
+    text-decoration: none;
+    color: #0d6efd;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #084298;
+}
+
+/* Хедер */
+header {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #198754;
+}
+
+header nav a {
+    margin-left: 1.5rem;
+    font-weight: 500;
+    color: #212529;
+}
+
+header nav a:hover {
+    color: #198754;
+}
+
+/* Главный блок */
+.hero {
+    background: linear-gradient(to right, #e0f7e9, #e8f5e9);
+    padding: 4rem 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #198754;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #495057;
+}
+
+.hero .btn {
+    background-color: #198754;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: #157347;
+}
+
+/* Преимущества */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+}
+
+.feature {
+    background: #f1fdf5;
+    border: 1px solid #d3f1e3;
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-4px);
+}
+
+.feature h3 {
+    color: #198754;
+    margin-bottom: 1rem;
+}
+
+.feature p {
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+/* Футер */
+footer {
+    background-color: #212529;
+    color: #adb5bd;
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #adb5bd;
+    margin: 0 1rem;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}

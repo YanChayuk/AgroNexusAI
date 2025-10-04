@@ -1,0 +1,121 @@
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #e74c3c;
+    --light-gray: #ecf0f1;
+    --dark-gray: #7f8c8d;
+    --success-color: #27ae60;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.header {
+    padding: 30px;
+    background: linear-gradient(135deg, var(--primary-color), #34495e);
+    color: white;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.header p {
+    margin: 5px 0 0;
+    color: var(--light-gray);
+    font-size: 16px;
+}
+
+.content {
+    padding: 30px;
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-size: 22px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--light-gray);
+}
+
+.keywords {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.keyword {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.search-section {
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: left;
+    padding: 12px 15px;
+    font-weight: 500;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+tr:hover {
+    background-color: rgba(52, 152, 219, 0.05);
+}
+
+.highlight {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.positive {
+    color: var(--success-color);
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--light-gray);
+    margin: 30px 0;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--dark-gray);
+    font-size: 14px;
+}
